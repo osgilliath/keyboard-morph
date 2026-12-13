@@ -4,7 +4,7 @@ this script bypasses the Gigabyte Control Center in my laptop and controls the k
 
 kinda like this:
 
-![demo vid](assets/demovid.mp4)
+![demo](assets/demogif.gif)
 
 this also comes up as a system tray icon so that you can turn it on and off and adjust the brightness.
 
