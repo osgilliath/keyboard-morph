@@ -48,7 +48,12 @@ $dll     = Get-ChildItem -Path "C:\Windows\System32", "C:\Program Files", "C:\Pr
 ## credits
 
 to some awesome developers who decompiled Clevo Control Center 3.0 and documented the interfaces.
-(i'll add links to their repos)
+
+[CppKeyboardColour](https://github.com/DeviceIoControl/CppKeyboardColour)
+
+[CustomClevoController](https://github.com/farukborann/custom-clevo-laptop-controller-windows-app)
+
+[OpenControlCenter](https://github.com/AlberttFrgk/OpenControlCenter)
 
 peace.
 
